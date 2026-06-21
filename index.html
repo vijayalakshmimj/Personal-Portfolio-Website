@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vijayalakshmi M J | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">Vijayalakshmi M J</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle">Toggle Theme</button>
+        <button class="menu-btn" id="menuBtn">Menu</button>
+      </div>
+    </nav>
+  </header>
+
+  <section id="home" class="hero container">
+    <div class="hero-text">
+      <h1>Vijayalakshmi M J</h1>
+      <h2>Aspiring Full-Stack Developer | Computer Science Engineering Student</h2>
+      <p>
+        Computer Science Engineering student with skills in Java, Spring Boot, SQL, MongoDB, and Full-Stack Development.
+        Passionate about building scalable applications and solving real-world problems through technology.
+      </p>
+      <p class="typing">Skills: <span id="typingText"></span></p>
+      <div class="hero-buttons">
+        <a href="assets/resume.pdf" class="btn" download>Download Resume</a>
+        <a href="#projects" class="btn btn-outline">View Projects</a>
+        <a href="[github.com](https://github.com/vijayalakshmimj)" target="_blank" class="btn">GitHub</a>
+        <a href="[linkedin.com](https://www.linkedin.com/in/vijayalakshmi-m-j-444771328/)" target="_blank" class="btn btn-outline">LinkedIn</a>
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="assets/profile.jpg" alt="Vijayalakshmi M J" />
+    </div>
+  </section>
+
+  <section id="about" class="section container">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        I am a B.E Computer Science Engineering student at R.M.D Engineering College with a CGPA of 8.13.
+        I am interested in Full-Stack Development, Java backend development, database systems, AI fundamentals, and IoT-based solutions.
+      </p>
+      <p>
+        My goal is to build efficient and scalable software applications while continuously improving my technical and problem-solving skills.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="section container">
+    <h2>Skills</h2>
+    <div id="skillsContainer" class="grid"></div>
+  </section>
+
+  <section id="projects" class="section container">
+    <h2>Projects</h2>
+    <div id="projectsContainer" class="grid"></div>
+  </section>
+
+  <section id="experience" class="section container">
+    <h2>Internship Experience</h2>
+    <div class="card">
+      <h3>Pantech E-Learning - Intern</h3>
+      <p>Learned software development concepts, completed technical learning modules, participated in hands-on projects, and improved problem-solving and teamwork skills.</p>
+    </div>
+  </section>
+
+  <section id="education" class="section container">
+    <h2>Education</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>R.M.D Engineering College</h3>
+        <p>Bachelor of Engineering - Computer Science Engineering</p>
+        <p>2023 - 2027 | CGPA: 8.13</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" class="section container">
+    <h2>Certifications</h2>
+    <div id="certificationsContainer" class="grid"></div>
+  </section>
+
+  <section id="achievements" class="section container">
+    <h2>Achievements</h2>
+    <div class="grid">
+      <div class="card">Presented IEEE Paper at Velammal Institute of Technology</div>
+      <div class="card">Participated in Technical Symposiums</div>
+      <div class="card">Participated in Coding Challenges</div>
+      <div class="card">Participated in Hackathons</div>
+      <div class="card">Technical Event Participation</div>
+    </div>
+  </section>
+
+  <section id="stats" class="section container">
+    <h2>Statistics</h2>
+    <div class="grid stats-grid">
+      <div class="card"><h3 id="statProjects">0</h3><p>Projects Completed</p></div>
+      <div class="card"><h3 id="statCerts">0</h3><p>Certifications Earned</p></div>
+      <div class="card"><h3 id="statTech">0</h3><p>Technologies Learned</p></div>
+      <div class="card"><h3 id="statHackathons">4</h3><p>Hackathons Participated</p></div>
+    </div>
+  </section>
+
+  <section id="github" class="section container">
+    <h2>GitHub Repositories</h2>
+    <div id="githubRepos" class="grid"></div>
+  </section>
+
+  <section id="contact" class="section container">
+    <h2>Contact</h2>
+    <div class="contact-wrapper">
+      <div class="card">
+        <p><strong>Email:</strong> vijayalakshmi.m.j.23@gmail.com</p>
+        <p><strong>Phone:</strong> +91 8925002309</p>
+        <p><strong>GitHub:</strong> github.com/vijayalakshmimj</p>
+        <p><strong>LinkedIn:</strong> linkedin.com/in/vijayalakshmi-m-j-444771328</p>
+      </div>
+
+      <form id="contactForm" class="card">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <input type="text" id="subject" placeholder="Subject" required />
+        <textarea id="message" placeholder="Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formMessage"></p>
+      </form>
+    </div>
+  </section>
+
+  <button id="scrollTopBtn" class="scroll-top">Top</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

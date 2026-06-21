@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <div class="admin-container">
+    <div class="admin-card">
+      <h1>Admin Dashboard</h1>
+      <button onclick="logout()">Logout</button>
+    </div>
+
+    <div class="admin-card">
+      <h2>Add Project</h2>
+      <form id="projectForm">
+        <input type="text" id="projectTitle" placeholder="Project Title" required />
+        <textarea id="projectDescription" placeholder="Description" required></textarea>
+        <input type="text" id="projectTechnologies" placeholder="Technologies comma separated" required />
+        <input type="text" id="projectFeatures" placeholder="Features comma separated" required />
+        <input type="text" id="projectGithub" placeholder="GitHub Link" />
+        <input type="text" id="projectLive" placeholder="Live Link" />
+        <button type="submit">Add Project</button>
+      </form>
+    </div>
+
+    <div class="admin-card">
+      <h2>Add Skill Category</h2>
+      <form id="skillForm">
+        <input type="text" id="skillCategory" placeholder="Category" required />
+        <input type="text" id="skillItems" placeholder="Items comma separated" required />
+        <button type="submit">Add Skill</button>
+      </form>
+    </div>
+
+    <div class="admin-card">
+      <h2>Add Certification</h2>
+      <form id="certForm">
+        <input type="text" id="certTitle" placeholder="Certification Title" required />
+        <input type="text" id="certProvider" placeholder="Provider" />
+        <input type="text" id="certLink" placeholder="Certificate Link" />
+        <button type="submit">Add Certification</button>
+      </form>
+    </div>
+
+    <div class="admin-card">
+      <h2>Contact Messages</h2>
+      <div id="messagesContainer"></div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
